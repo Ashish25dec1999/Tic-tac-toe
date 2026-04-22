@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(11, 243, 243);
+}
+
+.msgContainer {
+    text-align: center;
+    padding-bottom: 10vmin;
+    display: none;
+}
+
+#msg {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh - 40px;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+}
+
+.container .buttonBox {
+    width: 18vmin;
+    height: 18vmin;
+    margin: 0.5rem;
+    border-radius: 10px;
+    border: none;
+    font-size: 3rem;
+    font-weight: none;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0 0 1rem rgb(0, 0, 0, 0.2);
+    background-color: #ffff;
+    color: red;
+}
+
+#btnReset,
+#new-btn {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    width: 60vmin;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.reset {
+    padding-top: 1vmin;
+    text-align: center;
+}
